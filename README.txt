@@ -1,1 +1,1 @@
-My first Linux project on WSL.
+This repository marks my first exposure to Linux on WSL. Active Linux and DevOps learning continues in the "devops-foundations" repository.
